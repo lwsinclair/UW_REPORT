@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-12T06:56:31Z",
+  "_captured_run_id": "r_019eba9ded0a70a3806924792b9953f5",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: work.tblRecords was created.",
+    "NOTE: PROC SQL",
+    "NOTE: Table work.tblRecords created with 4 columns.",
+    "NOTE: PROC SQL statement used.",
+    "NOTE: PROC CONTENTS data=work.tblRecords"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

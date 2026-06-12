@@ -1,0 +1,13 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: work.tblRecords was created.
+NOTE: Option OBS changed to 100.
+NOTE: PROC SQL 
+
+NOTE: Table work.tblRecords created with 4 columns.
+NOTE: PROC SQL statement used.
+NOTE: PROC CONTENTS data=work.tblRecords
+
+NOTE: PROC CONTENTS completed: 0 observations, 4 variables
+NOTE: Second check — work.tblRecords exists as expected.

@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_snp_remove_formats_94",
+  "source_file": "SNP_Remove formats from a 94 table.sas",
+  "source_blob_sha": "b5c81439d40a38a7c959ffb0f8b339d3fe469f90",
+  "source_commit": "8df223ad29c182277149637378e01941abb4d792",
+  "tier": "real_data",
+  "notes": "Demonstrates stripping all variable formats from a SAS9.4 dataset using PROC DATASETS. Self-contained \u2014 uses sashelp.cars. No edits needed beyond adding RUN after PROC CONTENTS."
+}

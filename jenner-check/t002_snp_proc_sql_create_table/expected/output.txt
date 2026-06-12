@@ -1,0 +1,28 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: work.tblRecords
+Observations:  0
+Variables:     4
+
+Variables (in alphabetical order):
+
+  #  Variable   Type    Len  Format  Label
+---  ---------  ----  -----  ------  -----
+  1  Analyst    Char    200          
+  2  Records    Char    200          
+  3  tblName    Char    200          
+  4  timestamp  Char    200          
+
+-------------------------------------------------------------------------------
+
+
+  Obs  RECORDS          TBLNAME  TIMESTAMP  ANALYST
+-----  -------  ---------------  ---------  -------
+    1       42  PREM_LOSS_CLEAN          .  Bailey
+
+                                             After delete - should be empty                                             
+
+No observations in dataset.
+

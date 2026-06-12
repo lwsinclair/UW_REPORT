@@ -1,0 +1,72 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: sashelp.cars
+Observations:  12
+Variables:     15
+Label:         Automobile specifications
+
+Variables (in alphabetical order):
+
+  #  Variable     Type    Len  Format  Label
+---  -----------  ----  -----  ------  -----------------------------------
+  1  Cylinders     Num      8          Number of cylinders
+  2  DriveTrain   Char    200          Drive train type
+  3  EngineSize    Num      8          Engine size (liters)
+  4  Horsepower    Num      8          Maximum horsepower
+  5  Invoice       Num      8          Invoice price
+  6  Length        Num      8          Length in inches
+  7  Make         Char    200          Manufacturer
+  8  Model        Char    200          Model name
+  9  MPG_City      Num      8          City miles per gallon
+ 10  MPG_Highway   Num      8          Highway miles per gallon
+ 11  MSRP          Num      8          Manufacturer suggested retail price
+ 12  Origin       Char    200          Region of origin
+ 13  Type         Char    200          Vehicle type
+ 14  Weight        Num      8          Weight in pounds
+ 15  Wheelbase     Num      8          Wheelbase in inches
+
+-------------------------------------------------------------------------------
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: work.temp_cars
+Observations:  12
+Variables:     15
+
+Variables (in alphabetical order):
+
+  #  Variable     Type    Len  Format  Label
+---  -----------  ----  -----  ------  -----------------------------------
+  1  Cylinders     Num      8          Number of cylinders
+  2  DriveTrain   Char    200          Drive train type
+  3  EngineSize    Num      8          Engine size (liters)
+  4  Horsepower    Num      8          Maximum horsepower
+  5  Invoice       Num      8          Invoice price
+  6  Length        Num      8          Length in inches
+  7  Make         Char    200          Manufacturer
+  8  Model        Char    200          Model name
+  9  MPG_City      Num      8          City miles per gallon
+ 10  MPG_Highway   Num      8          Highway miles per gallon
+ 11  MSRP          Num      8          Manufacturer suggested retail price
+ 12  Origin       Char    200          Region of origin
+ 13  Type         Char    200          Vehicle type
+ 14  Weight        Num      8          Weight in pounds
+ 15  Wheelbase     Num      8          Wheelbase in inches
+
+-------------------------------------------------------------------------------
+
+
+  Obs   MAKE           MODEL   TYPE  ORIGIN  DRIVETRAIN   MSRP  INVOICE  ENGINESIZE  CYLINDERS  HORSEPOWER  MPG_CITY  MPG_HIGHWAY  WEIGHT  WHEELBASE  LENGTH
+-----  -----  --------------  -----  ------  ----------  -----  -------  ----------  ---------  ----------  --------  -----------  ------  ---------  ------
+    1  Acura  MDX             SUV    Asia    All         36945    33337         3.5          6         265        17           23    4451        106     189
+    2  Acura  RSX Type S 2dr  Sedan  Asia    Front       23820    21761           2          4         200        24           31    2778        101     172
+    3  Acura  TSX 4dr         Sedan  Asia    Front       26990    24647         2.4          4         200        22           29    3230        105     183
+    4  Acura  TL 4dr          Sedan  Asia    Front       33195    30299         3.2          6         270        20           28    3575        108     186
+    5  BMW    325Ci 2dr       Sedan  Europe  Rear        30795    28245         2.5          6         184        20           29    3197        107     176
+
+... 7 more observations (showing 5 of 12)
+

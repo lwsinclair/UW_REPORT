@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_snp_find_overlapping_records",
+  "source_file": "SNP_Find overlapping records in two tables.sas",
+  "source_blob_sha": "97956219dfcb9bad723e3be1fa33dfd462f220d7",
+  "source_commit": "8df223ad29c182277149637378e01941abb4d792",
+  "tier": "real_data",
+  "notes": "PROC SQL INTERSECT to find duplicate IDs across two tables. Original used macro variables &ID_Var, &_input1, &_input2 with no inline data. Added two mock policy datasets (5 rows each, 2 overlapping) and set the macro variables before the original SQL block."
+}

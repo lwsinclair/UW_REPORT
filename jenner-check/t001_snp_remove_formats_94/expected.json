@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-12T06:56:31Z",
+  "_captured_run_id": "r_019eba9c17e97033b1ffcec7a54fa31f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC CONTENTS data=sashelp.cars",
+    "NOTE: PROC CONTENTS completed: 12 observations, 15 variables",
+    "NOTE: DATA work.temp_cars",
+    "NOTE: Read 12 rows from sashelp.cars.",
+    "NOTE: Wrote work.temp_cars (12 rows, 15 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

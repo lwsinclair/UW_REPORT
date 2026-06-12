@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_snp_table_exists_check",
+  "source_file": "SNP_Table exists code.sas",
+  "source_blob_sha": "30c6f84413d92cc17405bd5902cb8c393547bf89",
+  "source_commit": "8df223ad29c182277149637378e01941abb4d792",
+  "tier": "real_data",
+  "notes": "Macro conditional %sysfunc(exist()) pattern for idempotent table creation. Original used UW_Data libname; adapted to work library. Added a second conditional check to demonstrate the branch that fires when the table already exists."
+}

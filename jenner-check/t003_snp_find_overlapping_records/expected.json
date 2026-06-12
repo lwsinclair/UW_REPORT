@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-12T06:56:31Z",
+  "_captured_run_id": "r_019eba9d6f6b7c32a61472194cddff78",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA work.policies_2020",
+    "NOTE: Processing inline DATALINES (5 lines)",
+    "NOTE: Read 5 rows from DATALINES.",
+    "NOTE: Wrote work.policies_2020 (5 rows, 1 columns).",
+    "NOTE: DATA work.policies_2021"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

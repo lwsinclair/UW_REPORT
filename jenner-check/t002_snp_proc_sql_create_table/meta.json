@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_snp_proc_sql_create_table",
+  "source_file": "SNP_Create new table using proc sql to specificy variable lengths.sas",
+  "source_blob_sha": "cd3080d5f249b70eb21a27588cb4db71bd4372bb",
+  "source_commit": "8df223ad29c182277149637378e01941abb4d792",
+  "tier": "real_data",
+  "notes": "PROC SQL CREATE TABLE with specific column widths, informat/format spec for datetime. Original used UW_Data libname; adapted to work library. Added INSERT, PROC PRINT, and DELETE to fully exercise the pattern."
+}
